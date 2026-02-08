@@ -1,0 +1,16 @@
+.venv/
+.git/
+.github/
+.env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+tests/
+.coverage
+coverage.xml
+htmlcov/
+*.md
+Makefile
